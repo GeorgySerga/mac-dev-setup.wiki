@@ -13,5 +13,19 @@ Don't forget to invest some time to change a wallpaper to the one of your taste,
 
 Extra one to think of - screenshots location. By default it's Desktop, which could get cluttered quickly. Open a screenshot tool and change it (I've created a new directory for screenshots in the Documents).
 
+Similarly, create a development directory in your home, to clone your dev projects to.
 
+# Tools list
+
+## Xcode Command Line Tools
+In order to use general terminal commands we need to execute `xcode-select --install` in our terminal. It is a set of Apple provided tools.
+
+## Homebrew
+A package manager, allows installation (and further management) of many applications with a single command in terminal, instead of looking for installation executables or building applications from the source. [Homebrew](https://brew.sh/)
+
+## Firefox and Chrome
+At least for the developer tools experience install a couple of alternative browsers [Firefox](https://www.mozilla.org/en-US/firefox/new/) and [Chrome](https://www.google.com/chrome/). Both are great, but Firefox is developed by the non-profit organization Mozilla, actively protecting users privacy and internet freedoms. For me a better cause is the reason to make Firefox the default browser, while using Chrome to double check the written code and use Google services, like Hangouts or Gmail.
+
+## Bitwarden
+Now we'd need to login to some of the services so it's time for the password manager. This could be any password manager of your choice, I use free and open source [Bitwarden](https://bitwarden.com/). Being cross platform it could be used anywhere. The most important part is: don't use the same (or highly similar, i.e. `facebook2019`, `linkedin2020`) password everywhere, don't use weak passwords, don't write them on a piece of a sticky note - you're better than this.
 
