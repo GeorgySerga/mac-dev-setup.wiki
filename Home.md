@@ -29,3 +29,17 @@ At least for the developer tools experience install a couple of alternative brow
 ## Bitwarden
 Now we'd need to login to some of the services so it's time for the password manager. This could be any password manager of your choice, I use free and open source [Bitwarden](https://bitwarden.com/). Being cross platform it could be used anywhere. The most important part is: don't use the same (or highly similar, i.e. `facebook2019`, `linkedin2020`) password everywhere, don't use weak passwords, don't write them on a piece of a sticky note - you're better than this.
 
+## Authy
+As an extra layer of security you can use two-factor authentication. Quite often it's also a requirement working with organizational repositories on github, or connecting to a corporate VPN. [Authy](https://authy.com) is one of the best apps to use, you can back up all the accounts and use the app on multiple platforms.
+
+## Slack/Telegram/Instant Messenger 
+Different organizations might use different apps and it's not entirely correct to call [Slack](https://slack.com/) just an instant messenger. But having password managers installed we can start installing applications which require authentication. I mention Slack just because lots of meetups or language/technology related groups exist in it. With [Telegram](https://telegram.org/) - it's just a highly versatile app for communication, which has great cross platform clients and general UX.
+
+## Maccy
+[Maccy](https://github.com/p0deje/Maccy) is an open source lightweight clipboard manager. Optimizes the process and backs you up when you accidentally overwrite the copy of something or need to do a routine work which requires a lot of Ctrl+C/Ctrl+V.
+
+## Unarchiver
+Working with files over internet you'd be getting a lot of compressed data, archived in different formats. [Unarchiver](https://theunarchiver.com/) supports a lot of them.
+
+## VLC
+Same as unarchiver, a tool to rule them all, but to open video/audio files and streams [VLC](https://www.videolan.org/vlc/index.html).
